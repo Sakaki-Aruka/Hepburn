@@ -1,0 +1,12 @@
+name: Hepburn
+version: '0.1'
+main: online.aruka.hepburn.Hepburn
+api-version: '1.21'
+
+commands:
+  hepburn:
+    permission: hepburn.command
+
+permissions:
+  hepburn.command:
+    default: true
